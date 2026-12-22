@@ -1,0 +1,6 @@
+{
+  "name": "Academic Faculty Portfolio",
+  "description": "A refined, editable multi-page academic portfolio template for college professors, lecturers, and faculty members.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
